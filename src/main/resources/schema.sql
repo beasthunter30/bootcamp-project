@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS accounts (
+  username VARCHAR(40) PRIMARY KEY,
+  password_hash VARCHAR(100) NOT NULL,
+  first_name VARCHAR(80) NOT NULL DEFAULT '',
+  last_name VARCHAR(80) NOT NULL DEFAULT '',
+  email VARCHAR(254) NOT NULL DEFAULT '',
+  phone VARCHAR(32) NOT NULL DEFAULT ''
+);
