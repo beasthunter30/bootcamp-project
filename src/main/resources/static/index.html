@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bootcamp Profile | Sign in</title><link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script></head>
+<body><main><h1>Bootcamp Profile</h1><p>Sign in to manage your personal profile.</p>
+<p id="status" role="status"></p><section><h2>Sign in</h2>
+<form action="/login" method="post"><label>Username<input name="username" autocomplete="username" required></label><label>Password<input type="password" name="password" autocomplete="current-password" required></label><button disabled>Sign in</button></form></section>
+<section><h2>Create account</h2><form id="signup" action="/signup" method="post"><label>Username<input name="username" autocomplete="username" required minlength="3" maxlength="40"></label><label>Password<input type="password" name="password" autocomplete="new-password" minlength="12" required></label><button disabled>Create account</button></form></section></main></body></html>
